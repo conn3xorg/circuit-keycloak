@@ -46,7 +46,7 @@ The database and role must exist; [circuit-postgres](https://github.com/conn3xor
 
 ```hcl
 module "postgres" {
-  source = "github.com/conn3xorg/circuit-postgres?ref=v0.3.0"
+  source = "github.com/conn3xorg/circuit-postgres?ref=v0.6.2"
 
   hosts          = { auth1 = "203.0.113.10" }
   users          = ["keycloak"]
