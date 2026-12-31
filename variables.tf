@@ -40,18 +40,18 @@ variable "ssh_become" {
 
 variable "keycloak_version" {
   type        = string
-  default     = "26.8.1"
-  description = "Keycloak release to install, such as \"26.8.1\". Change keycloak_sha256 with it. Raising it installs the new release beside the old one and upgrades Keycloak in place."
+  default     = "26.8.4"
+  description = "Keycloak release to install, such as \"26.8.4\". Change keycloak_sha256 with it. Raising it installs the new release beside the old one and upgrades Keycloak in place."
 
   validation {
     condition     = can(regex("^[0-9]+\\.[0-9]+\\.[0-9]+$", var.keycloak_version))
-    error_message = "keycloak_version must be a release number such as \"26.8.1\"."
+    error_message = "keycloak_version must be a release number such as \"26.8.4\"."
   }
 }
 
 variable "keycloak_sha256" {
   type        = string
-  default     = "4e2740b181faa2ea623a1c2ecf00855935311e546046e2f857615a47ed24cbe8"
+  default     = "2668ac3b86df262d3ee1356ab90610606d2648ef7f0cce7b718d62be52e9f9cd"
   description = "SHA-256 of keycloak-VERSION.tar.gz. Change it with keycloak_version."
 
   validation {
